@@ -49,7 +49,7 @@ $$M_k(n) = \min_{1 \le t < n} \left( 2\cdot M_k(t) + M_{k-1}(n-t) \right)$$
    - หรือเปิด PowerShell แล้วเรียกโปรแกรมโดยตรง (ตัวอย่าง):
 
 ```powershell
-& "C:\Users\Administrator\Desktop\home\Tower-of-Hanoi\dist\tower_of_hanoi.exe"
+& "Tower-of-Hanoi\dist\tower_of_hanoi.exe"
 ```
 
 ทางเลือก 2 — รันด้วย Python (สำหรับนักพัฒนา / ถ้าต้องการแก้โค้ด)
