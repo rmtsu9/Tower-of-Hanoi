@@ -39,21 +39,36 @@ $$M_k(n) = \min_{1 \le t < n} \left( 2\cdot M_k(t) + M_{k-1}(n-t) \right)$$
 - การคำนวณขั้นต่ำ: ฟังก์ชัน `frame_stewart(n, k)` ใช้ `functools.lru_cache` สำหรับ memoization
 - ตัวเฉลย: `solve_hanoi(...)` สร้างลำดับการย้ายตามการแบ่งแบบ Frame–Stewart และรักษา offset ของหมายเลขดิสก์เพื่อให้ผลลัพธ์แสดงหมายเลขดิสก์จริง
 
+
 วิธีรัน
-1. แนะนำให้รันใน virtual environment (ตัวอย่างบน Windows PowerShell):
+
+ทางเลือก 1 — รันจากไฟล์ .exe (แนะนำสำหรับผู้ใช้ Windows)
+
+- หากคุณได้สร้างไฟล์ .exe ไว้แล้ว (ตัวอย่างผลลัพธ์จะอยู่ในโฟลเดอร์ `dist/`):
+   - เปิด File Explorer แล้วดับเบิลคลิกที่ `dist\tower_of_hanoi.exe` เพื่อเริ่มเกม
+   - หรือเปิด PowerShell แล้วเรียกโปรแกรมโดยตรง (ตัวอย่าง):
+
+```powershell
+& "C:\Users\Administrator\Desktop\home\Tower-of-Hanoi\dist\tower_of_hanoi.exe"
+```
+
+ทางเลือก 2 — รันด้วย Python (สำหรับนักพัฒนา / ถ้าต้องการแก้โค้ด)
+
+1. แนะนำให้ใช้ virtual environment (venv)
+2. รันด้วย Python:
 
 ```powershell
 & C:/path/to/venv/Scripts/python.exe tower_of_hanoi.py
 ```
 
-2. หรือติดตั้ง PyInstaller ใน venv แล้วสร้างไฟล์ .exe (ตัวอย่าง):
+ทางเลือก 3 — สร้างไฟล์ .exe ใหม่ด้วย PyInstaller (ถ้าต้องการแพ็กไฟล์เอง)
 
 ```powershell
 & C:/path/to/venv/Scripts/python.exe -m pip install pyinstaller
 & C:/path/to/venv/Scripts/pyinstaller.exe --onefile --windowed tower_of_hanoi.py
 ```
 
-ไฟล์ .exe จะอยู่ที่โฟลเดอร์ `dist/` เมื่อการคอมไพล์สำเร็จ
+หลังสั่งสร้างไฟล์เสร็จแล้ว จะได้ไฟล์ `dist\tower_of_hanoi.exe`
 
 ทิปการใช้งาน
 - กด "Start Game" เพื่อเริ่ม (จะวางดิสก์ทั้งหมดบน Tower 1)
